@@ -21,4 +21,13 @@ Execution:
 ./client [-i ip] [-p port]
 
 --------------------------------------------------
+This project implements an AI agent (MyAgent) for the game HexThello, developed in C as part of a programming assignment.
+The agent is implemented in client.c and communicates with a game server to receive the current game state and return the optimal move.
+The agent is based on the MiniMax algorithm, with optional Alpha–Beta Pruning to improve performance. It recursively explores all legal moves 
+up to a predefined maximum depth, aiming to maximize its own advantage while minimizing the opponent’s. Game states are represented using a 
+Position structure, while moves are represented with a Move structure, and all move legality checks are handled internally.
+
+An evaluation function scores terminal or depth-limited states, allowing the agent to select the best possible move. Alpha–Beta Pruning 
+can be enabled or disabled via a command-line argument, making it possible to compare performance with and without pruning.
+The project demonstrates adversarial search, game state evaluation, and performance optimization techniques for turn-based strategy games.
 
